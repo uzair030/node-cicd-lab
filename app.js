@@ -2,7 +2,7 @@ const student = {
 
 id: 102,
 
-name: "Sara Khan",
+name: "Sara Ahmed",
 
 course: "Computer Science",
 
